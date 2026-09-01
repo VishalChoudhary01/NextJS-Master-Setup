@@ -2,7 +2,7 @@
 
 <p align="center">
   <img
-    src="./assets/nextjs_master_setup.png"
+    src="https://github.com/VishalChoudhary01/NextJS-Master-Setup/blob/main/assets/nextjs_master_setup.png"
     alt="nextjs-master-setup"
     width="104"
   />
