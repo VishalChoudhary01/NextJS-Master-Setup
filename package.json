@@ -1,0 +1,56 @@
+{
+  "name": "nextjs-master-setup",
+  "version": "0.4.1",
+  "description": "An adaptive Next.js project generator that builds a clean, conditional stack and architecture from your choices.",
+  "type": "module",
+  "bin": {
+    "nextjs-master-setup": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "assets"
+  ],
+  "engines": {
+    "node": ">=20.12.0"
+  },
+  "author": "Vishal Kumar Choudhary",
+  "license": "MIT",
+  "keywords": [
+    "nextjs",
+    "next.js",
+    "react",
+    "generator",
+    "scaffold",
+    "cli",
+    "starter",
+    "typescript",
+    "javascript",
+    "tailwindcss",
+    "shadcn",
+    "redux",
+    "zustand",
+    "react-query",
+    "react-hook-form",
+    "zod",
+    "motion",
+    "lenis"
+  ],
+  "dependencies": {
+    "@clack/prompts": "1.7.0",
+    "picocolors": "1.1.1"
+  },
+  "scripts": {
+    "check": "node --check bin/cli.js",
+    "test:manifest": "node tests/preflight.mjs",
+    "test:smoke": "node tests/smoke.mjs",
+    "test:zustand": "node tests/zustand.mjs",
+    "test:shadcn": "node tests/shadcn.mjs",
+    "test:regression": "node tests/regression-wizard.mjs",
+    "test:fixtures": "node tests/generate-fixtures.mjs",
+    "test": "npm run check && npm run test:manifest && npm run test:smoke && npm run test:zustand && npm run test:shadcn && npm run test:regression && npm run test:fixtures"
+  }
+}
