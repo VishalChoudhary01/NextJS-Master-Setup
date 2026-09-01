@@ -1,6 +1,6 @@
 {
   "name": "nextjs-master-setup",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "An adaptive Next.js project generator that builds a clean, conditional stack and architecture from your choices.",
   "type": "module",
   "bin": {
