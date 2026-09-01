@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# npm package archives
+*.tgz
+
+# Logs
+*.log
+
+# Coverage / generated output
+coverage/
+dist/
+build/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
