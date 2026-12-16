@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://nextjs-master.dev">
+<a href="https://nextjs-master-setup.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/nextjs-master-dark.svg" />
     <img src="./assets/brand/nextjs-master-light.svg" width="330" alt="NextJS Master — Adaptive Next.js Project Generator" />
@@ -15,7 +15,7 @@
 </p>
 
 <p>
-  <a href="https://nextjs-master.dev"><strong>Live website</strong></a>
+  <a href="https://nextjs-master-setup.vercel.app"><strong>Live website</strong></a>
   ·
   <a href="https://www.npmjs.com/package/nextjs-master-setup"><strong>npm package</strong></a>
   ·
