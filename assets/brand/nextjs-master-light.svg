@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -4 370 60" width="740" height="120" role="img" aria-labelledby="title desc">
+  <title id="title">NextJS Master light logo for the package README</title>
+  <desc id="desc">The standalone stepped N symbol, with a slim secondary segmented stroke and clear gaps, followed by the complete NextJS Master wordmark on a single horizontal line.</desc>
+  <defs>
+    <linearGradient id="mark-main" x1="18" y1="20" x2="106" y2="106" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A17A27"/><stop offset="1" stop-color="#765300"/>
+    </linearGradient>
+    <linearGradient id="mark-secondary" x1="38" y1="20" x2="88" y2="108" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#765300"/><stop offset="1" stop-color="#A17A27"/>
+    </linearGradient>
+    <linearGradient id="master-wordmark" x1="217" y1="10" x2="340" y2="50" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#765300"/><stop offset="1" stop-color="#A17A27"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(20 0) scale(0.45)">
+    <path d="M14 40 C14 30 24 24 33 29 L108 72.5 V101 L14 56.2 Z" fill="url(#mark-main)"/>
+    <path d="M14 53 L31 63 L31 101 L14 111 Z" fill="url(#mark-main)"/>
+    <path d="M41.25 66 L49.75 76 L49.75 107 L41.25 97 Z" fill="url(#mark-secondary)"/>
+    <path d="M75.5 28.5 L82.5 20 L82.5 49 L75.5 41.5 Z" fill="url(#mark-secondary)"/>
+    <path d="M91 14 L108 4.5 V63 L91 53 Z" fill="url(#mark-main)"/>
+  </g>
+  <g font-family="Instrument Sans, Arial, sans-serif" font-size="42" letter-spacing="-1.5">
+    <text x="80" y="41.5" font-weight="500" fill="#191A1D">NextJS</text>
+    <text x="217" y="41.5" font-weight="600" fill="url(#master-wordmark)">Master</text>
+  </g>
+</svg>
