@@ -1,767 +1,512 @@
 <div align="center">
 
-<p align="center">
-  <img
-    src="https://github.com/VishalChoudhary01/NextJS-Master-Setup/blob/main/assets/nextjs_master_setup.png"
-    alt="nextjs-master-setup"
-    width="104"
-  />
+<a href="https://nextjs-master.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/nextjs-master-dark.svg" />
+    <img src="./assets/brand/nextjs-master-light.svg" width="330" alt="NextJS Master — Adaptive Next.js Project Generator" />
+  </picture>
+</a>
+
+<p><strong>Build the Next.js project you actually need.</strong></p>
+
+<p>
+  Choose your project shape, language, styling, tools, integrations and application content.
+  Generate a focused Next.js foundation that follows those decisions.
 </p>
 
-<br />
-
-# nextjs-master-setup
-
-### Build the Next.js project you actually need.
-
-<p align="center">
-  A condition-driven Next.js CLI generator that turns project decisions into a focused, working application — without starting from a giant stack you have to clean up later.
+<p>
+  <a href="https://nextjs-master.dev"><strong>Live website</strong></a>
+  ·
+  <a href="https://www.npmjs.com/package/nextjs-master-setup"><strong>npm package</strong></a>
+  ·
+  <a href="https://github.com/VishalChoudhary01/NextJS-Master-Setup"><strong>Source code</strong></a>
 </p>
 
-<br />
-
-<pre>npx nextjs-master-setup@latest my-project</pre>
-
-<br />
-
-[![npm](https://img.shields.io/npm/v/nextjs-master-setup?style=flat-square&label=npm)](https://www.npmjs.com/package/nextjs-master-setup)
-[![license](https://img.shields.io/badge/license-MIT-black?style=flat-square)](./LICENSE)
-
-<br />
-
-`Conditional setup` · `Latest official releases` · `Validated output`
-
-<br />
-
-**One setup. One command. A project shaped around what you actually selected.**
+<p>
+  <a href="https://www.npmjs.com/package/nextjs-master-setup"><img src="https://img.shields.io/npm/v/nextjs-master-setup?style=flat-square&label=npm" alt="npm version" /></a>
+  <a href="https://www.npmjs.com/package/nextjs-master-setup"><img src="https://img.shields.io/npm/dm/nextjs-master-setup?style=flat-square&label=monthly%20downloads" alt="monthly npm downloads" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-89703B?style=flat-square" alt="MIT license" /></a>
+  <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js-%3E%3D20.12-43853D?style=flat-square&logo=node.js&logoColor=white" alt="Node.js 20.12 or newer" /></a>
+</p>
 
 </div>
 
 ---
 
-## See it in action
+## What is nextjs-master-setup?
 
-Watch `nextjs-master-setup` move from project decisions to a generated and validated Next.js foundation.
+<code>nextjs-master-setup</code> is an interactive CLI that helps you create a Next.js application around the choices you make.
 
-<div align="center">
+It starts with the official <code>create-next-app</code> scaffold, then conditionally adds the dependencies, configuration, providers, components and application structure that match your selections. It can also validate the generated project before moving it into your chosen destination.
 
-<video controls width="900">
-  <source src="./assets/nextjs-master-setup.mp4" type="video/mp4" />
-  Your browser does not support the video element.
-</video>
+> **Define the project. Choose the stack. Generate only what belongs. Validate before you build.**
 
-</div>
+A small marketing site does not need the same architecture as a data-heavy dashboard. Instead of giving every project one oversized starter and asking you to remove what you do not use, the generator lets you decide first.
 
-<p align="center">
-  <sub>Select your requirements → generate the stack → validate the result → start building.</sub>
-</p>
+## Get started
 
+You only need one command:
 
+~~~bash
+npx nextjs-master-setup@latest my-project
+~~~
 
----
+The interactive wizard guides you through the project configuration. When generation completes:
 
-## Why nextjs-master-setup?
+~~~bash
+cd my-project
+npm run dev
+~~~
 
-Starting a Next.js project is easy.
+Open [http://localhost:3000](http://localhost:3000) to start working on your application.
 
-The repetitive part is everything around it:
+The CLI installs dependencies with the package manager you selected. Use that package manager's development command if you chose pnpm, Yarn or Bun.
 
-- Which styling system?
-- Which state library?
-- Do I need server-state management?
-- Should animation be included?
-- Do I need smooth scrolling?
-- Do I need a theme system?
-- Which icon library?
-- Do I need forms and validation?
-- Should shadcn/ui be included?
-- Which sections, pages, or dashboard features belong in this project?
+### See the workflow
 
-Many starter templates answer those questions by shipping one large stack and asking you to remove what you do not need.
+The landing page includes an interactive walkthrough and a recorded CLI demonstration.
 
-`nextjs-master-setup` takes the opposite approach:
-
-<div align="center">
-
-### Decide first. Generate second.
-
-</div>
-
-You choose the project requirements first. The generated project is then shaped around those decisions.
+- [Explore the live product and feature walkthrough](https://nextjs-master.dev)
+- [Watch the recorded CLI demo](./assets/nextjs-master-setup.mp4)
 
 ---
 
-## What it solves
+## Why use it?
 
-A landing page does not necessarily need Redux.
+A new Next.js project often needs more than the initial scaffold. Developers repeatedly configure styling, state, data fetching, animation, themes, forms, icons, UI primitives, providers and folder structure.
 
-A small application may need Zustand but not React Query.
+<code>nextjs-master-setup</code> turns that repeated setup into explicit project decisions.
 
-A dashboard may benefit from Redux Toolkit, React Query, and a theme.
-
-Another project may intentionally use both Redux and Zustand.
-
-`nextjs-master-setup` makes those decisions explicit instead of forcing every project into the same starter architecture.
-
-### Before
-
-```text
-Start with a large starter
-        ↓
-Remove packages you do not need
-        ↓
-Remove files and providers
-        ↓
-Fix configuration
-        ↓
-Adjust the structure
-        ↓
-Start building
-```
-
-### With nextjs-master-setup
-
-```text
-Choose what the project needs
-        ↓
-Generate the selected stack
-        ↓
-Generate matching files + configuration
-        ↓
-Integrate selected capabilities
-        ↓
-Validate the result
-        ↓
-Start building
-```
-
----
-
-## One setup. The pieces you actually need.
-
-`nextjs-master-setup` is built around **conditional generation**.
-
-A capability is not included simply because the generator supports it.
-
-```text
-Selected capability
-        ↓
-Relevant dependency
-        ↓
-Relevant files
-        ↓
-Relevant configuration
-        ↓
-Relevant integration
-        ↓
-Validated project
-```
-
-And when a capability is not selected:
-
-```text
-Capability = No
-        ↓
-No unnecessary dependency
-No unnecessary architecture
-No unnecessary integration
-```
-
-The same idea applies to both **technology choices** and **application templates**.
-
----
-
-## Dependency freshness
-
-When a capability is selected, `nextjs-master-setup` is designed to prefer the **current stable release available from the official package registry**, where a compatible release is available.
-
-The goal is to avoid turning the generator into a frozen dependency bundle while keeping generation conditional and validated.
-
-```text
-Selected capability
-        ↓
-Resolve current official release
-        ↓
-Install only what was selected
-        ↓
-Generate matching integration
-        ↓
-Validate
-```
-
-> **Latest where available. Conditional by design.**
-
-Because package releases and compatibility can change over time, unsupported combinations should be rejected or handled explicitly rather than silently producing a broken project.
-
----
-
-## What you can choose
-
-| Area | Options |
+| Without a conditional generator | With nextjs-master-setup |
 |---|---|
-| **Project** | Landing Page / Website / Dashboard |
-| **Language** | JavaScript / TypeScript |
-| **Styling** | Tailwind CSS v4 / Global CSS |
-| **Code quality** | ESLint / Biome / None |
+| Start from a large fixed starter | Start by choosing the project you are building |
+| Remove dependencies you do not need | Add only the capabilities you select |
+| Delete unused providers and files | Generate matching integrations and structure |
+| Manually wire libraries together | Generate the selected provider and configuration setup |
+| Adapt a fixed page or dashboard template | Select the sections, pages or dashboard areas |
+| Discover setup problems later | Build and run relevant checks before promotion |
+
+### What this gives you
+
+- **A project shaped around its purpose.** Choose a landing page, multi-page website or dashboard.
+- **Less dependency overhead.** Optional packages are tied to the capabilities you select.
+- **A cleaner starting structure.** Generated files and integrations follow the selected configuration.
+- **Independent technology choices.** Redux Toolkit and Zustand can be selected separately.
+- **JavaScript or TypeScript.** Keep the generated source in the language you prefer.
+- **A checked result.** The generator validates generated files and runs the applicable build, type and lint checks.
+- **A repeatable setup flow.** Use the same configuration process for different projects without maintaining a personal mega-starter.
+
+---
+
+## Choose what your project needs
+
+Every option below is configurable in the wizard. Supporting a technology does not mean it is automatically included in every generated project.
+
+| Area | Available choices |
+|---|---|
+| **Project type** | Landing Page · Website · Dashboard |
+| **Language** | JavaScript · TypeScript |
+| **Package manager** | npm · pnpm · Yarn · Bun |
+| **Styling** | Tailwind CSS v4 · Global CSS |
+| **Code quality** | ESLint · Biome · None |
+| **React Compiler** | Optional |
 | **Animation** | Motion |
 | **Smooth scrolling** | Lenis |
-| **Theme** | next-themes |
-| **State** | Redux Toolkit / Zustand / both / neither |
+| **Theme** | Light · Dark · System support with <code>next-themes</code> |
+| **Client state** | Redux Toolkit · Zustand · Both · Neither |
 | **Server state** | TanStack React Query |
 | **Forms** | React Hook Form |
 | **Validation** | Zod |
-| **Icons** | Lucide React / React Icons / both / neither |
-| **Utilities** | `clsx` / `tailwind-merge` |
-| **UI** | shadcn/ui + selected primitives |
-| **Navigation** | Optional Navbar |
-| **Structure** | Selected sections / pages / dashboard features |
+| **Icons** | React Icons · Lucide React · Both · Neither |
+| **Utilities** | <code>clsx</code> · <code>tailwind-merge</code> |
+| **UI primitives** | Optional shadcn/ui components |
+| **Navigation** | Optional generated Navbar |
+| **Application content** | Select sections, pages or dashboard features |
 
-> **Supporting a technology does not mean every generated project contains it.**
+### Independent state management
 
----
+Redux Toolkit and Zustand are separate choices. You can use one, both or neither.
 
-## A quick mental model
-
-Think of the generator as a project decision layer:
-
-```text
-                         Your requirements
-                                 │
-                 ┌───────────────┼───────────────┐
-                 │               │               │
-              Project           Stack          Content
-                 │               │               │
-          Landing / Website   Tailwind          Hero
-          Dashboard           Global CSS        Features
-                              Motion            Pricing
-                              Lenis             FAQ
-                              Zustand           CTA
-                              Redux             Pages
-                              Theme             Dashboard
-                 │               │               │
-                 └───────────────┼───────────────┘
-                                 ↓
-                         Generated application
-                                 ↓
-                            Validation
-                                 ↓
-                          Ready to develop
-```
-
----
-
-## State management stays independent
-
-Redux Toolkit and Zustand are independent selections.
-
-| Redux | Zustand | Result |
+| Redux Toolkit | Zustand | Generated state setup |
 |:---:|:---:|---|
-| No | No | No global state library |
-| Yes | No | Redux architecture |
-| No | Yes | Zustand architecture |
-| Yes | Yes | Redux + Zustand |
+| Off | Off | No optional global-state library |
+| On | Off | Redux Toolkit |
+| Off | On | Zustand |
+| On | On | Redux Toolkit + Zustand |
 
-That means you can intentionally choose **either, both, or neither**.
+TanStack React Query is a separate option for server-state and asynchronous data workflows. It does not require you to select either global-state library.
 
----
+### Motion and smooth scrolling are separate
 
-## Animation + smooth scrolling
+Choose the combination that suits the experience:
 
-These are separate capabilities.
+- Motion only
+- Lenis only
+- Motion + Lenis
+- Neither
 
-```text
-Motion only
-Lenis only
-Motion + Lenis
-Neither
-```
+### Forms and validation
 
-Choose Motion when the project needs an animation layer.
+React Hook Form and Zod can be selected independently. When both are selected, the generator includes the resolver integration that connects them. Selecting Zod without React Hook Form can still generate a reusable schema.
 
-Choose Lenis when the project needs smooth scrolling.
+### Icons and utility helpers
 
-The two capabilities do not have to travel together.
+React Icons and Lucide React can be used independently or together. On the Tailwind CSS path, <code>clsx</code> and <code>tailwind-merge</code> are also selectable utility choices. shadcn/ui manages the utility dependencies it requires.
 
 ---
 
-## Theme support
+## Generate the application structure too
 
-Theme support is optional.
+The generator does not stop at choosing packages. You can also choose which application content should exist in the generated project.
 
-When selected, the generated project can include theme infrastructure such as:
+### Landing Page
 
-- `next-themes`
-- a theme provider
-- a theme toggle
-- semantic theme tokens
+Choose from:
 
-Example semantic values:
+- Hero
+- Features
+- Testimonials
+- Pricing
+- FAQ
+- Call to action
 
-```text
---primary
---primary-foreground
---background
---foreground
---muted
---muted-foreground
-```
+### Website
 
-This gives generated UI a consistent semantic foundation across light and dark themes.
+Choose the pages you need:
+
+- About
+- Contact
+- Projects
+- Blog
+
+### Dashboard
+
+Choose the product areas you want to start with:
+
+- Overview
+- Users
+- Settings
+- Products
+- Orders
+
+The Navbar is optional. Unselected sections, pages and dashboard features are not generated just because the CLI supports them.
 
 ---
 
-## shadcn/ui when you actually need it
+## Optional shadcn/ui setup
 
-`shadcn/ui` is an optional capability.
+Choose shadcn/ui when you want its component primitives in your project. The generator creates the shadcn configuration, utility helper and only the components you select.
 
-When enabled, the generator handles the supported shadcn setup as part of project generation and generates only the primitives you selected.
+Available primitives:
 
-```text
-Choose shadcn
-      ↓
-Choose primitives
-      ↓
-Configure the project
-      ↓
-Resolve required dependencies
-      ↓
-Generate selected UI
-      ↓
-Integrate with templates
-      ↓
-Validate
-```
-
-### Current primitives
-
-| Component | Purpose |
+| Component | Use |
 |---|---|
-| **Button** | Actions, CTAs, navigation actions |
-| **Card** | Structured content surfaces |
-| **Input** | Form controls |
-| **Label** | Form labels |
-| **Separator** | Visual boundaries |
-| **Skeleton** | Loading placeholders |
+| Button | Actions and calls to action |
+| Card | Grouped content surfaces |
+| Input | Form input |
+| Label | Form labels |
+| Separator | Visual separation |
+| Skeleton | Loading placeholders |
 
-### JavaScript or TypeScript
+The generated files follow your selected language:
 
-The shadcn setup follows the language you selected:
+- TypeScript projects receive <code>.ts</code> and <code>.tsx</code> files.
+- JavaScript projects receive <code>.js</code> and <code>.jsx</code> files.
 
-```text
-TypeScript → .ts / .tsx
-JavaScript  → .js / .jsx
-```
-
-For example:
-
-```text
-TypeScript
-→ button.tsx
-→ card.tsx
-→ utils.ts
-```
-
-```text
-JavaScript
-→ button.jsx
-→ card.jsx
-→ utils.js
-```
-
-A JavaScript project is not silently converted to TypeScript.
-
-### shadcn + Tailwind CSS v4
-
-The supported shadcn path in this release is:
-
-```text
-Tailwind CSS v4 + shadcn/ui → supported
-Global CSS + shadcn/ui      → not supported
-```
-
-Unsupported combinations are rejected instead of producing a partially configured project.
-
-### `cn()` and utility composition
-
-Generated shadcn projects can use the standard composition pattern:
-
-```text
-shadcn/ui
-    ↓
-  cn()
-    ↓
-clsx + tailwind-merge
-```
-
-For plain Tailwind projects, `clsx` and `tailwind-merge` can remain independently selectable.
+**Compatibility:** shadcn/ui currently requires **Tailwind CSS v4** in this generator. The combination of shadcn/ui and Global CSS is rejected during configuration preflight instead of generating an unsupported setup.
 
 ---
 
-## Selective application templates
+## How generation works
 
-Conditional generation is not limited to npm packages.
+The CLI follows a staged workflow:
 
-It also applies to the actual application content.
+~~~text
+Your project choices
+        ↓
+Configuration preflight
+        ↓
+Create the Next.js scaffold
+        ↓
+Resolve selected package versions
+        ↓
+Generate matching files and integrations
+        ↓
+Install selected dependencies
+        ↓
+Validate the generated project
+        ↓
+Move the validated project to your destination
+~~~
 
-### Landing pages
+### Conditional by design
 
-Possible sections include:
+A selected capability should have the dependency, files and configuration needed to use it.
 
-```text
-Hero
-Features
-Testimonials
-Pricing
-FAQ
-CTA
-```
+An unselected capability should not leave behind its optional package or integration.
 
-Selecting:
+Package versions are resolved from the npm registry at generation time using the configured distribution tags. This avoids treating the generator as a fixed bundle of old dependency versions.
 
-```text
-Hero
-Features
-CTA
-```
+### Validation before promotion
 
-means those are the sections generated for the project.
+Generation takes place in a temporary staging directory. The project is moved to the requested destination only after the validation pipeline succeeds.
 
-### Websites
+Depending on your selected language and code-quality tool, validation includes:
 
-Website projects can select the pages they need instead of receiving every available page.
+- Generated-file and import integrity checks.
+- Verification of the selected installed packages.
+- A Next.js production build.
+- TypeScript type checking for TypeScript projects.
+- ESLint or Biome checks when selected.
 
-### Dashboards
-
-Dashboard projects can select product areas such as:
-
-```text
-Overview
-Users
-Products
-Orders
-Settings
-```
-
-Only selected features belong in the generated application.
+The generator does not overwrite an existing destination directory. Choose a new project name or destination before running it.
 
 ---
 
-## Example setups
+## Example configurations
 
-These examples show how different requirements can produce different foundations.
+These are examples of combinations you can build, not fixed presets.
 
 ### Minimal landing page
 
-```text
+~~~text
 Landing Page
-+ TypeScript
-+ Global CSS
-+ ESLint
-+ Navbar
-+ Hero
-```
+JavaScript
+Global CSS
+No optional state library
+Navbar
+Hero + Features + CTA
+~~~
 
-### Animated marketing site
+### Animated marketing website
 
-```text
+~~~text
 Landing Page
-+ TypeScript
-+ Tailwind CSS v4
-+ ESLint
-+ Motion
-+ Lenis
-+ Theme
-+ Navbar
-+ Selected sections
-```
+TypeScript
+Tailwind CSS v4
+Motion + Lenis
+Theme
+React Icons
+Navbar
+Hero + Features + Pricing + FAQ + CTA
+~~~
 
-### Lightweight client-state application
+### Lightweight website
 
-```text
+~~~text
 Website
-+ TypeScript
-+ Tailwind CSS v4
-+ Zustand
-+ Selected pages
-```
+JavaScript
+Tailwind CSS v4
+Zustand
+TanStack React Query
+React Hook Form + Zod
+About + Contact + Projects
+~~~
 
 ### Structured dashboard
 
-```text
+~~~text
 Dashboard
-+ TypeScript
-+ Tailwind CSS v4
-+ ESLint
-+ Redux Toolkit
-+ React Query
-+ Theme
-+ Selected features
-```
+TypeScript
+Tailwind CSS v4
+ESLint
+Redux Toolkit
+TanStack React Query
+Theme
+Overview + Users + Products + Orders + Settings
+~~~
 
-### shadcn project
+### shadcn-enabled application
 
-```text
+~~~text
 Landing Page
-+ TypeScript
-+ Tailwind CSS v4
-+ Theme
-+ Zustand
-+ React Icons
-+ shadcn/ui
-+ Button
-+ Card
-+ Navbar
-+ Hero
-+ Features
-+ CTA
-```
+TypeScript
+Tailwind CSS v4
+Theme
+shadcn/ui
+Button + Card + Input
+Hero + Features + CTA
+~~~
 
 ---
 
-## What a generated project can look like
+## Generated project structure
 
-The exact tree is conditional on the choices made during generation.
+The final tree depends on your choices. A project may include the following areas:
 
-A shadcn-enabled example can look like:
-
-```text
+~~~text
 my-project/
-├── components.json
-└── src/
-    ├── app/
-    ├── components/
-    │   ├── common/
-    │   ├── motion/
-    │   ├── providers/
-    │   ├── shared/
-    │   └── ui/
-    │       ├── button.*
-    │       ├── card.*
-    │       ├── input.*
-    │       ├── label.*
-    │       ├── separator.*
-    │       └── skeleton.*
-    ├── config/
-    ├── features/
-    ├── lib/
-    ├── sections/
-    ├── state/
-    └── store/
-```
+├── src/
+│   ├── app/
+│   │   ├── layout.*
+│   │   ├── page.*
+│   │   └── globals.css
+│   ├── components/
+│   │   ├── common/
+│   │   ├── providers/
+│   │   └── ui/             # selected shadcn primitives only
+│   ├── config/
+│   ├── features/
+│   ├── lib/
+│   ├── sections/           # selected landing sections
+│   ├── state/              # selected Zustand setup
+│   └── store/              # selected Redux setup
+├── package.json
+├── next.config.*
+└── README.md
+~~~
 
-> The real tree is conditional. A project does not receive every folder simply because the generator supports it.
-
----
-
-## Built for developer trust
-
-A generator is only useful when the generated result can be trusted.
-
-The validation flow is designed around the selected configuration rather than treating successful package installation as the definition of success.
-
-```text
-Developer choices
-        ↓
-Generated project
-        ↓
-Validation
-        ↓
-Build
-        ↓
-Lint / typecheck
-        ↓
-Ready to develop
-```
-
-The contract is simple:
-
-```text
-Selected capability
-→ should exist and work
-```
-
-```text
-Unselected capability
-→ should not leave unnecessary architecture behind
-```
-
-The npm artifact is also tested separately from the development checkout so the packaged CLI is verified as a real consumer experience.
-
----
-
-## What gets validated
-
-Generated projects can be checked for:
-
-```text
-✓ package configuration
-✓ selected dependencies
-✓ absence of unselected dependencies
-✓ generated files
-✓ imports
-✓ provider wiring
-✓ selected templates
-✓ Next.js build
-✓ ESLint / Biome
-✓ TypeScript typecheck where applicable
-```
-
-A capability should be both **present** and **usable**.
-
----
-
-## One command to get started
-
-The core workflow is intentionally simple:
-
-```bash
-npx nextjs-master-setup@latest my-project
-```
-
-Then:
-
-```text
-Choose the project
-        ↓
-Choose the language
-        ↓
-Choose the styling
-        ↓
-Choose the capabilities
-        ↓
-Choose the application structure
-        ↓
-Generate
-        ↓
-Validate
-        ↓
-Start building
-```
-
----
-
-## Installation
-
-Create a project directly from npm:
-
-```bash
-npx nextjs-master-setup@latest my-project
-```
-
-Then follow the interactive choices.
-
-The generator builds the corresponding project foundation from those selections.
-
----
-
-## Supported package managers
-
-| Package manager | Install | Development |
-|---|---|---|
-| **npm** | `npm install` | `npm run dev` |
-| **pnpm** | `pnpm install` | `pnpm dev` |
-| **Yarn** | `yarn install` | `yarn dev` |
-| **Bun** | `bun install` | `bun dev` |
-
----
-
-## Why this approach is different
-
-| Traditional starter | `nextjs-master-setup` |
-|---|---|
-| Start with everything | Start with your requirements |
-| Remove unused packages | Generate selected packages |
-| Clean up unused architecture | Generate matching architecture |
-| Manually wire integrations | Wire selected integrations |
-| Receive a fixed template | Select project content |
-| Validate after cleanup | Validate the generated result |
-
-> The goal is not to maximize the number of included technologies.
->
-> The goal is to generate the project that belongs to the decisions you made.
-
----
-
-## What `nextjs-master-setup` is not
-
-It is not:
-
-- a giant static starter containing every possible technology
-- a UI component library
-- a runtime dependency for generated applications
-- a replacement for Next.js
-- a tool for silently upgrading an existing application
-
-It is a:
-
-> **Conditional Next.js project generator.**
-
----
-
-## In one sentence
-
-> **`nextjs-master-setup` turns developer choices into a focused Next.js application by selecting the stack, generating the architecture and templates that belong in the project, wiring the selected integrations, and validating the result.**
+Some directories are conditional. For example, the generated project does not receive Redux files when Redux Toolkit is not selected, and the <code>ui/</code> directory is created only when shadcn components are selected.
 
 ---
 
 ## Requirements
 
-Use the runtime and tooling requirements supported by the current project configuration.
+Before running the CLI, make sure you have:
 
-The generated application follows the language, styling, tooling, and capability selections made during setup.
+- **Node.js 20.12.0 or newer.**
+- One supported package manager: npm, pnpm, Yarn or Bun.
+- An internet connection to download the CLI, create the Next.js scaffold and retrieve the selected packages.
+
+The CLI uses the package manager you choose for the generated application.
+
+## CLI options
+
+Show the available commands:
+
+~~~bash
+npx nextjs-master-setup@latest --help
+~~~
+
+Choose the generated language directly:
+
+~~~bash
+# JavaScript
+npx nextjs-master-setup@latest my-project --js
+
+# TypeScript
+npx nextjs-master-setup@latest my-project --ts
+~~~
+
+Skip the interactive wizard and use its non-interactive defaults:
+
+~~~bash
+npx nextjs-master-setup@latest my-project --yes
+~~~
+
+Check the CLI version:
+
+~~~bash
+npx nextjs-master-setup@latest --version
+~~~
 
 ---
 
-## Documentation & project files
+## After generation
 
-Useful project resources:
+The CLI installs the selected dependencies before it reports success. Move into the generated project and start its development server with the package manager you selected.
 
-- [Changelog](./CHANGELOG.md)
-- [License](./LICENSE)
-- [nextjs-master-setup on npm](https://www.npmjs.com/package/nextjs-master-setup)
+| Package manager | Development command |
+|---|---|
+| npm | <code>npm run dev</code> |
+| pnpm | <code>pnpm dev</code> |
+| Yarn | <code>yarn dev</code> |
+| Bun | <code>bun dev</code> |
+
+To create a production build later, use the package manager's <code>build</code> script.
 
 ---
+
+## Frequently asked questions
+
+<details>
+  <summary><strong>Does this replace create-next-app?</strong></summary>
+
+  No. The CLI uses <code>create-next-app</code> to create the base Next.js application, then adds the selected integrations, dependencies and application structure.
+</details>
+
+<details>
+  <summary><strong>Does every generated project include every supported library?</strong></summary>
+
+  No. Optional dependencies, providers, components and templates follow the choices you make. The purpose is to avoid shipping a fixed stack to every project.
+</details>
+
+<details>
+  <summary><strong>Can I use both Redux Toolkit and Zustand?</strong></summary>
+
+  Yes. They are independent choices, so you can select Redux Toolkit, Zustand, both or neither.
+</details>
+
+<details>
+  <summary><strong>Can I use JavaScript instead of TypeScript?</strong></summary>
+
+  Yes. Choose JavaScript in the wizard or use the <code>--js</code> flag. The generated files and optional UI components follow the selected language.
+</details>
+
+<details>
+  <summary><strong>Can I select shadcn/ui with Global CSS?</strong></summary>
+
+  Not currently. The supported shadcn/ui generation path requires Tailwind CSS v4. The CLI checks this before generation and explains unsupported combinations.
+</details>
+
+<details>
+  <summary><strong>Will it overwrite a folder with the same project name?</strong></summary>
+
+  No. The CLI stops when the destination directory already exists. Choose a different name or remove the existing directory yourself before retrying.
+</details>
+
+<details>
+  <summary><strong>Is nextjs-master-setup a runtime dependency?</strong></summary>
+
+  No. It is a project-generation CLI. The generated application receives only the packages required by the configuration you selected.
+</details>
+
+---
+
+## Project links
+
+- **Live website:** [nextjs-master.dev](https://nextjs-master.dev)
+- **npm package:** [nextjs-master-setup](https://www.npmjs.com/package/nextjs-master-setup)
+- **Source repository:** [VishalChoudhary01/NextJS-Master-Setup](https://github.com/VishalChoudhary01/NextJS-Master-Setup)
+- **Landing-page repository:** [VishalChoudhary01/NextJS-Master](https://github.com/VishalChoudhary01/NextJS-Master)
+- **Changelog:** [CHANGELOG.md](./CHANGELOG.md)
+- **License:** [MIT](./LICENSE)
 
 ## Contributing
 
-A practical contribution flow is:
+Issues, ideas and pull requests are welcome.
 
-```text
-Clone
-  ↓
-Install
-  ↓
-Run locally
-  ↓
-Make changes
-  ↓
-Test
-  ↓
-Open a PR
-```
+For local development:
 
-Use the repository's existing scripts and test setup when working on changes.
+~~~bash
+git clone https://github.com/VishalChoudhary01/NextJS-Master-Setup.git
+cd NextJS-Master-Setup
+npm install
+~~~
 
----
+Run the available checks:
+
+~~~bash
+npm test
+~~~
+
+The test script runs the CLI syntax check, manifest/preflight checks, smoke tests, capability tests, regression wizard tests and generated fixtures.
+
+When contributing, keep conditional generation intact: a selected capability should be integrated, and an unselected capability should not leave unnecessary files or dependencies behind.
 
 ## Author
 
-**Vishal Kumar Choudhary**
-
-Creator and developer of `nextjs-master-setup`.
-
----
+**Vishal Kumar Choudhary**  
+Creator and maintainer of <code>nextjs-master-setup</code>.
 
 ## License
 
-MIT License — Copyright (c) 2026 Vishal Kumar Choudhary
-
-See [`LICENSE`](./LICENSE) for the full license text.
-
-<br />
+MIT © 2026 Vishal Kumar Choudhary. See [LICENSE](./LICENSE) for details.
 
 <div align="center">
 
-<sub>Choose the stack. Generate the architecture. Start building.</sub>
+**Choose the stack. Generate the architecture. Start building.**
+
+<a href="https://nextjs-master.dev">nextjs-master.dev</a>
 
 </div>
