@@ -26,7 +26,7 @@
   <a href="https://www.npmjs.com/package/nextjs-master-setup"><img src="https://img.shields.io/npm/v/nextjs-master-setup?style=flat-square&label=npm" alt="npm version" /></a>
   <a href="https://www.npmjs.com/package/nextjs-master-setup"><img src="https://img.shields.io/npm/dm/nextjs-master-setup?style=flat-square&label=monthly%20downloads" alt="monthly npm downloads" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-89703B?style=flat-square" alt="MIT license" /></a>
-  <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js-%3E%3D20.12-43853D?style=flat-square&logo=node.js&logoColor=white" alt="Node.js 20.12 or newer" /></a>
+  <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js-%3E%3D20.12-89703B?style=flat-square&logo=node.js&logoColor=white" alt="Node.js 20.12 or newer" /></a>
 </p>
 
 </div>
