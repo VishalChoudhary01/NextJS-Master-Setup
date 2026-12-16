@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { VERSION, dependencyNames } from "../bin/cli.js";
 
-assert.equal(VERSION, "0.4.0");
+assert.equal(VERSION, "0.4.3");
 
 const manifest = dependencyNames({
   useMotion: true,

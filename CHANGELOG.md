@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.4.3
+
+### Added
+
+- Refreshed the public README with the NextJS Master brand, product feature documentation, and live website links.
+- Added light and dark brand logo assets to the published package.
+
+### Fixed
+
+- Synchronized the CLI `--version` output with the package version.
+- Replaced outdated website links in the README with the live Vercel site.
+
 ## 0.4.0
 
 ### Added

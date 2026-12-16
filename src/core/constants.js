@@ -1,4 +1,4 @@
-const VERSION = "0.4.0";
+const VERSION = "0.4.3";
 
 const INSTALL_TIMEOUT_MS = Number(
   process.env.NEXTJS_MASTER_SETUP_INSTALL_TIMEOUT_MS || 12 * 60 * 1000,

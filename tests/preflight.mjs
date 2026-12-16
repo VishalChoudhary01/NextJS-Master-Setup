@@ -5,7 +5,7 @@ import {
   dependencyNames,
 } from "../bin/cli.js";
 
-assert.equal(VERSION, "0.4.0");
+assert.equal(VERSION, "0.4.3");
 
 const allOn = {
   projectType: "landing",

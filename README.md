@@ -66,7 +66,7 @@ The CLI installs dependencies with the package manager you selected. Use that pa
 
 The landing page includes an interactive walkthrough and a recorded CLI demonstration.
 
-- [Explore the live product and feature walkthrough](https://nextjs-master.dev)
+- [Explore the live product and feature walkthrough](https://nextjs-master-setup.vercel.app)
 - [Watch the recorded CLI demo](./assets/nextjs-master-setup.mp4)
 
 ---
@@ -465,7 +465,7 @@ To create a production build later, use the package manager's <code>build</code>
 
 ## Project links
 
-- **Live website:** [nextjs-master.dev](https://nextjs-master.dev)
+- **Live website:** [nextjs-master-setup.vercel.app](https://nextjs-master-setup.vercel.app)
 - **npm package:** [nextjs-master-setup](https://www.npmjs.com/package/nextjs-master-setup)
 - **Source repository:** [VishalChoudhary01/NextJS-Master-Setup](https://github.com/VishalChoudhary01/NextJS-Master-Setup)
 - **Landing-page repository:** [VishalChoudhary01/NextJS-Master](https://github.com/VishalChoudhary01/NextJS-Master)
@@ -507,6 +507,6 @@ MIT © 2026 Vishal Kumar Choudhary. See [LICENSE](./LICENSE) for details.
 
 **Choose the stack. Generate the architecture. Start building.**
 
-<a href="https://nextjs-master.dev">nextjs-master.dev</a>
+<a href="https://nextjs-master-setup.vercel.app">nextjs-master-setup.vercel.app</a>
 
 </div>
